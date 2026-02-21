@@ -1,0 +1,22 @@
+# Dependencies
+server/node_modules
+client/node_modules
+node_modules
+
+# Environment
+
+# Credits state
+
+# Build output
+client/dist
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+new ieee paper12\[2].pdf
+Conference-template-A4.doc
+.agent/rules/ieee.md
